@@ -4,6 +4,11 @@
 
 Specification of a multi-agent AI Brain architecture
 
+A specification in Polish, delivered as one DOCX document, of a multi-agent architecture called "Mózg AI" (AI Brain).
+
+The 1 original files are in `sources/original/`, unchanged, and indexed in
+[SOURCES.md](SOURCES.md). No version has been approved yet, so `versions/` and `deliverables/` hold no documents.
+
 Created from AI Chat Blueprint 0.4.0.
 
 ## Target LLM compatibility
